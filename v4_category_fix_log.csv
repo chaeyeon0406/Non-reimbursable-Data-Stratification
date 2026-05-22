@@ -1,0 +1,803 @@
+﻿코드,병원,명칭,변경전,변경후
+D659201C,세브란스,"인유두종바이러스(Human Papillomavirus,HPV)유전자형검사[DNAMicroarray법], 핵산교잡-유전자형그룹1(누659나(01))",처치 및 수술료,검사료
+D658604C,세브란스,"인유두종바이러스(HumanPapilloma virus,HPV)유전자형검사[실시간중합효소연쇄반응법], 핵산증폭-유전자형그룹1(누658바(04))",처치 및 수술료,검사료
+CZ978,삼성,"공여자유래-cf DNA, 장기이식 (위탁)",처치 및 수술료,검사료
+FZ673,삼성,전기임피던스 단층영상술,처치 및 수술료,검사료
+EZ983,세브란스,비장 경직도 검사(노983),초음파 영상료,초음파 검사료
+LZ063,삼성,일회성 횡행근 신경차단술 [유도료 포함],처치 및 수술료,마취료
+LZ063,서울성모,[신의료]일회성 배가로근면 차단술,처치 및 수술료,마취료
+LZ001,삼성,전신마취 중 진통통각지수 감시,처치 및 수술료,마취료
+MZ016,삼성,맞춤 전정 운동,처치 및 수술료,이학요법료(물리치료료)
+SZ630,세브란스,고강도초음파집속술[뇌] MRI 유도료(편측)(조630),자기공명영상진단료(MRI),처치 및 수술료
+SZ630,아산,자기공명영상유도하 고강도 초음파집속술[뇌] (자기공명유도료),자기공명영상진단료(MRI),처치 및 수술료
+3Z2610000,서울대,초음파유도하양수채취,처치 및 수술료,검사료
+3Z2610000,서울대,산전진단 염색체분석,기타,검사료
+2Z9620001,서울성모,라섹수술(Lasek) 단안 Conventional Ablation,처치 및 수술료,기타
+R3896,아산,정관수술[양측]-정관절제술 또는 결찰술,처치 및 수술료,기타
+4Z0E00010,세브란스,근감소증에서의 이중에너지 방사선 흡수계측법을 이용한 체성분 분석,검사료,기타
+HZ227,서울대,F-18 Florbetaben Brain PET(도227),기타,영상진단 및 방사선 치료료
+HZ227,아산,F-18 플로르베타벤 뇌 양전자방출전산화단층촬영,양전자단층촬영료(PET),영상진단 및 방사선 치료료
+HZ228,삼성,F-18 플루트메타몰 뇌양전자단층촬영,영상진단 및 방사선 치료료,기타
+HZ228,아산,F-18 플루트메타몰 뇌 양전자방출전산화단층촬영,양전자단층촬영료(PET),기타
+HZ228,서울성모,PET CT Brain(F-18 플루트메타몰),영상진단 및 방사선 치료료,기타
+TX009,세브란스,디지털치료기기를 이용한 만성 불면증 환자의 인지행동치료(제품명: Somzz)(통합-4),정신요법료,기타
+TX009,서울성모,[혁신](솜즈)디지털 치료기기를 이용한 만성 불면증 환자의 인지행동치료,검사료,기타
+BL5400KD,삼성,PRISMAFLEX HP-X SET,기타,폴리믹신B 고정화섬유를 이용한 혈액관류요법용
+BL5400KD,세브란스,Prismaflex HP-X Set,기타,폴리믹신B 고정화섬유를 이용한 혈액관류요법용
+BL5400TP,삼성,TORAYMYXIN PMX-20R,기타,폴리믹신B 고정화섬유를 이용한 혈액관류요법용
+BL5400TP,세브란스,Toraymyxin(PMX-20R),기타,폴리믹신B 고정화섬유를 이용한 혈액관류요법용
+BM5109CD,서울대,HYPAFIX,드레싱 고정류,기타
+BM5109CD,서울대,HYPAFIX,드레싱 고정류,기타
+BM5101BY,서울대,웰픽스롤 반창고,드레싱 고정류,기타
+BM5106EM,서울대,3M TRANSPORE WHITE SURGICAL TAPE,드레싱 고정류,기타
+BM5106EM,아산,3M TRANSPORE WHITE SURGICAL TAPE,드레싱 고정류,기타
+BM5100XX,삼성,ART EAR COVER,기타,드레싱 고정류
+BM5100XX,세브란스,Art Ear Cover L,기타,드레싱 고정류
+BM5100XX,세브란스,Art Ear Cover S,기타,드레싱 고정류
+BM5108BF,삼성,네츄럴픽스에스아이롤반창고,기타,드레싱 고정류
+BM5102DE,세브란스,Hypafix Gentle Touch 10cm*2M,기타,드레싱 고정류
+BM5103AL,삼성,애드고픽스젠틀부직반창고,기타,드레싱 고정류
+BM5107EM,서울대,듀라포어서지컬테이프,드레싱 고정류,기타
+BM5107EM,아산,듀라포어서지컬테이프,드레싱 고정류,기타
+BJ4801NX,서울대,ASAN-ZINEU BALLOON CATHETER,풍선확장 경막외강 유착박리술용,기타
+BJ4801NX,아산,ASAN-ZINEU BALLOON CATHETER,풍선확장 경막외강 유착박리술용,기타
+BJ4801NX,서울성모,ASAN-ZINEU Balloon Cathter All Size  (Juvenui),풍선확장 경막외강 유착박리술용,기타
+BJ4802NX,서울대,ASAN-ZINEU F BALLOON CATHETER,풍선확장 경막외강 유착박리술용,기타
+BJ4802NX,아산,ASAN-ZINEU F BALLOON CATHETER,풍선확장 경막외강 유착박리술용,기타
+BJ4803NX,삼성,JVN_FC 03 BALLOON CATHETER,기타,풍선확장 경막외강 유착박리술용
+BJ4801DA,세브란스,Expedio Balloon Catheter,기타,풍선확장 경막외강 유착박리술용
+BJ4804NX,세브란스,"JVN FC 01S Balloon Cath 195mm, JVN_FC00S",기타,풍선확장 경막외강 유착박리술용
+BJ4804NX,세브란스,"JVN FC 01S Balloon Cath 340mm, JVN_FC01S",기타,풍선확장 경막외강 유착박리술용
+BL6051VY,서울대,CHONDRO-GIDE,연골 결손 환자에서의 자가 골수 줄기 세포 치료술용,기타
+BL6050GH,서울대,TRICELL BMC KIT,연골 결손 환자에서의 자가 골수 줄기 세포 치료술용,기타
+BC4101DI,세브란스,Tension Band Pin,기타,CABLE SYSTEM
+BC7001BW,서울대,MEDPOR SHEET,CRANIOFACIAL IMPLANTS,기타
+BC7001BW,아산,MEDPOR SHEET,CRANIOFACIAL IMPLANTS,기타
+BC7002BW,삼성,MEDPOR ORBITAL PRODUCT,기타,CRANIOFACIAL IMPLANTS
+BC7002BW,세브란스,Medpor Enophthalmos Wedge (9542)(Regular Right)(),기타,CRANIOFACIAL IMPLANTS
+BC7002BW,세브란스,Medpor Enophthalmos Wedge (9542)(Regular-Left)(),기타,CRANIOFACIAL IMPLANTS
+BC7003BW,서울대,MEDPOR EAR PRODUCT,CRANIOFACIAL IMPLANTS,기타
+BC7003BW,아산,MEDPOR EAR PRODUCT,CRANIOFACIAL IMPLANTS,기타
+BC7005BW,세브란스,Medpor Implant(Cranial Hemisphere)(6mm),기타,CRANIOFACIAL IMPLANTS
+BC8001HO,세브란스,MCS-Customized Cranial Implant,기타,CRANIOFACIAL IMPLANTS
+BC7009GC,삼성,OMNIPORE CRANIOTOMY GAP WEDGE,기타,CRANIOFACIAL IMPLANTS
+BC7002FF,서울대,티앤알 CRANIOFACIAL 임플란트,CRANIOFACIAL IMPLANTS,기타
+BC7002FF,아산,티앤알 CRANIOFACIAL 임플란트,CRANIOFACIAL IMPLANTS,기타
+BC7002FF,서울성모,"티앤알 Craniofacial 임플란트 15*100*0.4*46mm, Craniotomy Gap Filler GF9-151H (T&R Biofab(티앤알바이오팹))",CRANIOFACIAL IMPLANTS,기타
+BC7002FF,서울성모,"티앤알 Craniofacial 임플란트 All Size, 0.6*4.6mm EV-0721,EV-1024,EV-1226 (T&R Biofab(티앤알바이오팹))",CRANIOFACIAL IMPLANTS,기타
+BC8000CB,서울대,CUMIMF PLATE SYSTEM,CRANIOFACIAL IMPLANTS,기타
+BC8000CB,아산,CUMIMF PLATE SYSTEM,CRANIOFACIAL IMPLANTS,기타
+BC8000MG,삼성,FACEGIDE,기타,CRANIOFACIAL IMPLANTS
+BC8000MG,세브란스,Facegide-Plate1 (진단 및 3D wafer 포함),기타,CRANIOFACIAL IMPLANTS
+BC8000MG,세브란스,Facegide-Plate2 (진단 및 3D wafer 포함),기타,CRANIOFACIAL IMPLANTS
+BC8000MG,세브란스,Facegide-Plate3 (진단 및 3D wafer 포함),기타,CRANIOFACIAL IMPLANTS
+BC8003QH,서울대,PRIMARY-P,CRANIOFACIAL IMPLANTS,기타
+BC8003QH,아산,PRIMARY-P,CRANIOFACIAL IMPLANTS,기타
+BC8003QH,서울성모,Primary-P 50-100mm PCP.A.B.C (Cusmedi Inc.),CRANIOFACIAL IMPLANTS,기타
+BC8003QH,서울성모,Primary-P 100-120mm PCP.A.B.C (Cusmedi Inc.),CRANIOFACIAL IMPLANTS,기타
+BC8003QH,서울성모,Primary-P 120-140mm PCP.A.B.C (Cusmedi Inc.),CRANIOFACIAL IMPLANTS,기타
+BC8003QH,서울성모,Primary-P 140-160mm PCP.A.B.C (Cusmedi Inc.),CRANIOFACIAL IMPLANTS,기타
+BC7011BW,삼성,MEDPOR TITAN FAN PLATE,기타,CRANIOFACIAL IMPLANTS
+BC7011BW,세브란스,Medpor Titan Fan MTB Barrier Sheets 1.0m,기타,CRANIOFACIAL IMPLANTS
+BC7011BW,세브란스,Medpor Titan Fan MTM Sheets 0.85mm,기타,CRANIOFACIAL IMPLANTS
+BC8002CB,서울대,CUMIZ IMPLANT SYSTEM,CRANIOFACIAL IMPLANTS,기타
+BC8002CB,아산,CUMIZ IMPLANT SYSTEM,CRANIOFACIAL IMPLANTS,기타
+BC8001QT,서울대,EASYMADE CF,CRANIOFACIAL IMPLANTS,기타
+BC8001QT,아산,EASYMADE CF,CRANIOFACIAL IMPLANTS,기타
+BC8003CB,서울대,CUMIO IMPLANT SYSTEM,CRANIOFACIAL IMPLANTS,기타
+BC8003CB,아산,CUMIO IMPLANT SYSTEM,CRANIOFACIAL IMPLANTS,기타
+BC8004CB,서울대,CUMIMF MINI PLATE SYSTEM,CRANIOFACIAL IMPLANTS,기타
+BC8004CB,아산,CUMIMF MINI PLATE SYSTEM,CRANIOFACIAL IMPLANTS,기타
+BL3004EA,세브란스,No Sting Barrier Film(28ml 스프레이),기타,OSTOMY용 ACCESSORY
+BL3011GD,세브란스,Brava Barrier Cream(60g),기타,OSTOMY용 ACCESSORY
+BL3012GD,삼성,BRAVA ADHESIVE REMOVER SPRAY,기타,OSTOMY용 ACCESSORY
+BL3012GD,세브란스,Brava Adhesive Remover Spray(50㎖),기타,OSTOMY용 ACCESSORY
+BL3013GD,세브란스,Brava Skin Barrier Spray(50㎖),기타,OSTOMY용 ACCESSORY
+BL3004GD,삼성,COMFEEL BARRIER CREAM,기타,OSTOMY용 ACCESSORY
+BL3004GD,세브란스,Comfeel Barrier Cream (60ml),기타,OSTOMY용 ACCESSORY
+BL3003MV,삼성,"NILTAC ADHESIVE REMOVER, ESENTA ADHESIVE REMOVER",기타,OSTOMY용 ACCESSORY
+BL3003MV,세브란스,Esenta Adhesive Remover Spray 150ml,기타,OSTOMY용 ACCESSORY
+BL3003MV,세브란스,Esenta Adhesive Remover Spray 50ml,기타,OSTOMY용 ACCESSORY
+BL3007BQ,삼성,ESENTA SKIN BARRIER SPRAY,기타,OSTOMY용 ACCESSORY
+BL3007BQ,세브란스,Esenta Skin Barrier Spray 50ml,기타,OSTOMY용 ACCESSORY
+BM9001VD,삼성,BLAD-CARE,기타,방광내 점적주입 재료
+BM9001VD,세브란스,Blad-Care,기타,방광내 점적주입 재료
+BM9001QV,세브란스,"플리시스(Fleecys), DAB-500",기타,방광내 점적주입 재료
+BTB01613,삼성,CERVICAL SPACER C+,기타,척추전용형 동종골(MACHINED ALLOGRAFT BONE SPACER)
+BTB01613,세브란스,Cervical Spacer C+,기타,척추전용형 동종골(MACHINED ALLOGRAFT BONE SPACER)
+BTT01013,삼성,CG REALLO PUTTY,기타,동종진피
+BTT01013,세브란스,CG Reallo Putty 1cc,기타,동종진피
+BTT01013,세브란스,CG Reallo Putty 3cc,기타,동종진피
+BTT01013,세브란스,CG Reallo Putty 5cc,기타,동종진피
+BTT01013,세브란스,CG Reallo Putty 8cc,기타,동종진피
+BTT01213,세브란스,"CG Reallo Paste, 0.5cc",기타,동종진피
+BTT01126,삼성,"BELLAGEN PLUS, SUREDERM UROGEN PLUS, SUREGEN, EVOFILL, 에보필",기타,동종진피
+BTT01126,세브란스,Bellagen Plus 0.3cc,기타,동종진피
+BTT01126,세브란스,Bellagen Plus 0.5cc,기타,동종진피
+BTT01126,세브란스,Bellagen Plus 1cc,기타,동종진피
+BTT01126,세브란스,Bellagen Plus 3cc,기타,동종진피
+BTT01126,세브란스,Bellagen Plus 5cc,기타,동종진피
+BTT01113,삼성,"CG REALLO INJECT, CG REALLO INJECT PLUS, CG REALLO INJECT PRO, REALLO INJECT FINE",기타,동종진피
+BTT01113,세브란스,CG Reallo Inject 1cc,기타,동종진피
+BTT01113,세브란스,CG Reallo Inject 3cc,기타,동종진피
+BTT01097,삼성,SCFILL,기타,동종진피
+BJ4704PY,세브란스,Viva RF Electrode 18G,기타,갑상선 양성결절의 고주파 열치료용
+BJ4704PY,세브란스,Viva RF Electrode 19G,기타,갑상선 양성결절의 고주파 열치료용
+BJ4701GX,세브란스,갑상선 고주파 열치료용 Well-Point RF Elcetrode(Cool-tip)(Thyroid),기타,갑상선 양성결절의 고주파 열치료용
+BJ4801BY,세브란스,Epidural Catheter(Epistim),기타,경막외강 신경박리술 및 감압 신경성형술용
+BJ4806UN,삼성,EPINAUT,기타,경막외강 신경박리술 및 감압 신경성형술용
+BJ4803RA,세브란스,St. Reed plus(SWV33),기타,경막외강 신경박리술용
+BJ4806RA,세브란스,Claudi Care 내시경적 경막외강 신경근성형술용,기타,내시경적 경막외강 신경근성형술용
+BE4303DL,세브란스,Trabecular Metal Femoral Cone Augment,기타,기타 관절치환용 재료
+BE4304DL,세브란스,Trabecular Metal Tibial Cone Augment,기타,기타 관절치환용 재료
+BJ4514LR,세브란스,"Dragonfly Opstar Imaging Cath, 1014652",기타,관상동맥내 광학파 단층촬영용
+BM2001JQ,서울대,텐드라메피텔,상처고정 및 보호용(카테터 고정용 제외),기타
+BM2001QI,삼성,MEPITEL ONE,기타,상처고정 및 보호용(카테터 고정용 제외)
+BM2001QI,세브란스,Mepitel One 10*18cm,기타,상처고정 및 보호용(카테터 고정용 제외)
+BM2001QI,세브란스,Mepitel One 5*7.5cm,기타,상처고정 및 보호용(카테터 고정용 제외)
+BM2001QI,세브란스,Mepitel One 7.5*10cm,기타,상처고정 및 보호용(카테터 고정용 제외)
+BM2000JI,서울대,INNOMED SILICONE TAPE,상처고정 및 보호용(카테터 고정용 제외),기타
+BM2000JI,아산,INNOMED SILICONE TAPE,상처고정 및 보호용(카테터 고정용 제외),기타
+BM2002LG,서울대,이노테이프,상처고정 및 보호용(카테터 고정용 제외),기타
+BM2002LG,아산,INNOTAPE,상처고정 및 보호용(카테터 고정용 제외),기타
+BM2002LG,서울성모,"이노테이프 1.9*75Cm S70400 (Zhejiang Longterm Medical Technology Co.,Ltd)",상처고정 및 보호용(카테터 고정용 제외),기타
+BM2002LG,서울성모,"이노테이프 2.5*75Cm S70500 (Zhejiang Longterm Medical Technology Co.,Ltd)",상처고정 및 보호용(카테터 고정용 제외),기타
+BM2009EA,삼성,MICROPORE S SURGICAL TAPE,기타,상처고정 및 보호용(카테터 고정용 제외)
+BM2001HF,삼성,이지텍,기타,상처고정 및 보호용(카테터 고정용 제외)
+BM2000JH,서울대,에스알티오(SRTO),상처고정 및 보호용(카테터 고정용 제외),기타
+BM2000JH,아산,SRTO,상처고정 및 보호용(카테터 고정용 제외),기타
+BM2000AL,서울대,프리컷픽스젠틀롤테이프,상처고정 및 보호용(카테터 고정용 제외),기타
+BM2000AL,아산,프리컷픽스젠틀롤테이프,상처고정 및 보호용(카테터 고정용 제외),기타
+BM2000AL,서울성모,프리컷픽스젠틀롤테이프 15Cm*1.5M  (Addgocompany),상처고정 및 보호용(카테터 고정용 제외),기타
+BM2000AL,서울성모,프리컷픽스젠틀롤테이프 10Cm*1.5M  (Addgocompany),상처고정 및 보호용(카테터 고정용 제외),기타
+BM2000AL,서울성모,프리컷픽스젠틀롤테이프 5Cm*1.5M  (Addgocompany),상처고정 및 보호용(카테터 고정용 제외),기타
+BM2000AL,서울성모,프리컷픽스젠틀롤테이프 2.5Cm*1.5M  (Addgocompany),상처고정 및 보호용(카테터 고정용 제외),기타
+BM2000GD,삼성,BIATAIN CONTACT,기타,상처고정 및 보호용(카테터 고정용 제외)
+BK7005AR,삼성,ELATEX,기타,압박고정용 치료재료
+BK7000GS,서울대,PLIO,압박고정용 치료재료,기타
+BK7000GS,아산,PLIO,압박고정용 치료재료,기타
+BE3001US,세브란스,RIO Disposable Kit(MAKO),기타,로봇보조 인공관절 치환술용 절삭기
+BE3001US,서울성모,RIO Disposable Kit All Size  (Mako Surgical Corp),기타 관절치환용 재료,로봇보조 인공관절 치환술용 절삭기
+BM0600EC,세브란스,Freestyle Libre CGM Sensor,기타,연속혈당측정용전극
+BM6003KV,삼성,DEXCOM G7 CGM SENSOR,기타,연속혈당측정용전극
+BM6003KV,세브란스,Dexcom G7 CGM Sensor,기타,연속혈당측정용전극
+BM0601EC,삼성,FREESTYLE LIBRE 2 CGM SENSOR,기타,연속혈당측정용전극
+BM0601EC,세브란스,Freestyle Libre 2 CGM Sensor,기타,연속혈당측정용전극
+BM2601QQ,세브란스,Regenseal 3% 1ml,기타,연조직 재건용
+BM2601QQ,세브란스,Regenseal 3% 3ml,기타,연조직 재건용
+BM2601QQ,세브란스,Regenseal 6% 1ml,기타,연조직 재건용
+BM2601QQ,세브란스,Regenseal 6% 3ml,기타,연조직 재건용
+BM2601KQ,삼성,COLTRIX TENDOREGEN,기타,연조직 재건용
+BM2601KQ,세브란스,"Coltrix Tendoregen 3%, 1ml*1EA TL310",기타,연조직 재건용
+BM2601KQ,세브란스,"Coltrix Tendoregen 3%, 3ml*1EA TL330",기타,연조직 재건용
+BM2600VT,삼성,"콜라플레오(COLLAPLEO), 에이스콜(ACE COL), 뉴젠콜(NEWGENCOL), 셀리본큐(CELLIBONE-Q), 텐리젠(TENREGEN), 콜힐업(COLHEALUP), 젠콜에이(GENCOL A), 케이비콜, 콜라텔로(COLATELO), 지씨웰빙콜라필(GCWBCOLLAFILL), 콜티젠(COLTIGEN), 콜라플레오 플러스",기타,연조직 재건용
+BM2600VT,세브란스,에이스콜(ACE COL) 1ml,기타,연조직 재건용
+BM2600VT,세브란스,에이스콜(ACE COL) 3ml,기타,연조직 재건용
+BM2601LN,서울대,"CUREGEN(큐어젠), CURELIF(큐어리프), LIFCURE(리프큐어), RENAGEN(레나젠)",연조직 재건용,기타
+BM2601OP,세브란스,CollaShield 1ml,기타,연조직 재건용
+BM2601OP,세브란스,"CollaShield, 3ML",기타,연조직 재건용
+BM2600RX,서울대,STRATTICE,연조직 재건용,기타
+BM2600RX,아산,STRATTICE,연조직 재건용,기타
+BM2600RH,세브란스,"Encol(이엔콜) 콜라겐 9%, 1cc",기타,연조직 재건용
+BM2600RH,세브란스,"Encol(이엔콜) 콜라겐 9%, 3cc",기타,연조직 재건용
+BM2600PK,서울대,TISSUEDERM,연조직 재건용,기타
+BM2600PK,아산,TISSUEDERM,연조직 재건용,기타
+BM2600PK,서울성모,TissueDerm All Size  (Plcoskin),연조직 재건용,기타
+BM2600PK,서울성모,"TissueDerm All Size,90*90*1.8mm  (Plcoskin)",연조직 재건용,기타
+BM2600PK,서울성모,TissueDerm All Size  (Plcoskin),연조직 재건용,기타
+BM2600PK,서울성모,"TissueDerm 48*28*1.8mm,G2 Type PS2020G2-05 (Plcoskin)",연조직 재건용,기타
+BM2600FI,삼성,BIOBRIDGE,기타,연조직 재건용
+BM2601AT,삼성,MEDEOR™ MATRIX,기타,연조직 재건용
+BM2601FF,서울대,"프라우덤(PROUDERM), 써지레이(SURGILAY)",연조직 재건용,기타
+BM2601FF,아산,"프라우덤(PROUDERM), 써지레이(SURGILAY)",연조직 재건용,기타
+BM2600FF,삼성,"리프로덤 플러스(REPRODERM PLUS), 리프로덤(REPRODERM), 쎈덤(SSENDERM), 안티라(ANTIRA), 리프로덤 숄더(REPRODERM SHOULDER), 리프로덤 SD(REPRODERM SD)",기타,연조직 재건용
+BM2600AD,삼성,REGENETEN BIOINDUCTIVE IMPLANT W/ DELIVERY SYSTEM,기타,연조직 재건용
+BM2600AD,세브란스,"Regeneten bioinductive system, LARGE, 4566",기타,연조직 재건용
+BM2600AD,세브란스,"Regeneten bioinductive system, MEDIUM, 4565",기타,연조직 재건용
+BM2600CM,삼성,BIOBRACE,기타,연조직 재건용
+BM0001MT,서울대,ATEC(PROBE ＆ VACCUM SET),유방 생검용,기타
+BM0001MT,서울성모,ATEC(Probe&Vacuum Set) All Size (Hologic),유방 생검용,기타
+BM0003EE,삼성,"MAMMOTOME ELITE BIOPSY SYSTEM(MEH1, MEP13)",기타,유방 생검용
+BM0003EE,세브란스,Mammotome Elite Biopsy System(MEP13)(13G),기타,유방 생검용
+BM0002GU,삼성,ENCOR BIOPSY PROBES(PROBE + RINSE/VACUUM TUBINHG ASSEMBLY),기타,유방 생검용
+BM3011KS,서울대,실리콘 인조유방,인공유방,기타
+BC0101AT,서울대,DBX PUTTY,인체조직유래 2차 가공뼈,기타
+BC0101AT,아산,DBX PUTTY,인체조직유래 2차 가공뼈,기타
+BC0101ED,서울대,EXFUSE,인체조직유래 2차 가공뼈,기타
+BC0101ED,아산,EXFUSE,인체조직유래 2차 가공뼈,기타
+BC0111AW,삼성,GRAFTON DBM ORTHOBLEND,기타,인체조직유래 2차 가공뼈
+BC0103IE,서울대,OSTEOSPARX C,인체조직유래 2차 가공뼈,기타
+BC0103IE,아산,OSTEOSPARX C,인체조직유래 2차 가공뼈,기타
+BC0103IE,서울성모,Osteosparx C 5cc  (Isotis Orthobiologics),인체조직유래 2차 가공뼈,기타
+BC0105ED,서울대,"XGEN GRAFT, CAREFUSE-C, XGEN DBM GRAFT",인체조직유래 2차 가공뼈,기타
+BI0500ZY,세브란스,Paracel(RivoFlavin)(1.5㎖),기타,각막교차결합술용
+BI0500ZY,세브란스,VibeX Rapid(RivoFlavin)(1.8㎖),기타,각막교차결합술용
+BM2620RH,세브란스,"Encarti 9%, 3ml",기타,대퇴과 연골손상에 대한 미세골절술용
+BI0641YD,서울대,OLOGEN,특수재질안구영역임플란트(녹내장 수술용),기타
+BI0641YD,아산,OLOGEN,특수재질안구영역임플란트(녹내장 수술용),기타
+BI0641YD,서울성모,Ologen All Size . (Aeon Astron Europe B.V.),특수재질안구영역임플란트(녹내장 수술용),기타
+BK7101EA,서울대,3M COBAN SELF-ADHERENT WRAP,자착성(탄력)붕대,기타
+BK7101EA,아산,3M COBAN SELF-ADHERENT WRAP,자착성(탄력)붕대,기타
+BK7111DQ,서울대,PEHAHAFT LATEX FREE,자착성(탄력)붕대,기타
+BK7111DQ,아산,PEHAHAFT LATEX FREE,자착성(탄력)붕대,기타
+BK7102VS,삼성,ROGG LATEXFREE HAFT CREPP,기타,자착성(탄력)붕대
+BK7100ZN,서울대,MASON LOOPS,자착성(탄력)붕대,기타
+BK7100ZN,아산,MASON LOOPS,자착성(탄력)붕대,기타
+BK7100FI,서울대,DEFLATE,자착성(탄력)붕대,기타
+BK7100FI,아산,DEFLATE,자착성(탄력)붕대,기타
+BI0202HY,세브란스,Artis T PL E(Toric IOL),기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0204LN,삼성,"TECNIS TORIC 1-PIECE INTRAOCULAR LENS(IOL), TECNIS TORIC II 1-PIECE IOL",기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0204LN,세브란스,Tecnis Toric 1-Piece Intraocular Lens(IOL),기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0200VG,서울대,HOYA VIVINEX TORIC,조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0200VG,아산,HOYA VIVINEX TORIC,조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0207LN,삼성,"TECNIS EYHANCE IOL, TECNIS EYHANCE IOL WITH TECNIS SIMPLICITY DELIVERY SYSTEM",기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0207LN,세브란스,Tecnis Eyhance IOL 전규격,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0207LN,세브란스,Tecnis Eyhance IOL 13mm,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0212EB,서울대,클라레온 팬옵틱스 토릭,조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0212EB,아산,클라레온 팬옵틱스 토릭,조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0212EB,서울성모,"(연성)클라레온 팬옵틱스 토릭 All Size  (Alcon Laboratories,Inc)",조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0211EB,삼성,클라레온 팬옵틱스,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0211EB,세브란스,Clareon PanOptix Trifocal IOL,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0200LN,삼성,"TECNIS EYHANCE TORIC II IOL, TECNIS EYHANCE TORIC II IOL WITH TECNIS SIMPLICITY DELIVERY SYSTEM",기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0200LN,세브란스,Tecnis Eyhace Toric II IOL,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0200LN,세브란스,Tecnis Eyhace Toric II IOL Delivery System,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0215EB,삼성,클라레온 비비티 토릭,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0215EB,세브란스,Clareon Vivity Toric,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0213EB,삼성,클라레온 비비티,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0213EB,세브란스,Clareon Vivity,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0207OZ,삼성,AT ELANA 841P,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0207OZ,세브란스,AT Elana 841P,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0212LN,삼성,테크니스 퓨어SEE,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0212LN,세브란스,Tecnis PureSee IOL,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0212LN,세브란스,"Tecnis PureSee IOL,ZEN00V",기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0213LN,삼성,테크니스 퓨어SEE 토릭,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BI0213LN,세브란스,TECNIS PureSee Toric II IOL,기타,조절성 인공수정체 (ACCOMMODATIVE IOL)
+BM3102DV,세브란스,Endotine Forehead,기타,주름개선용 임플란트
+BM2104JO,서울대,"GUARDIX-SP(가딕스-SP),GUARDHEAL(가드힐), BARRIWEL(배리웰)",척추경막외 유착방지제,기타
+BM2103JO,삼성,"GUARDIX-SP PLUS(가딕스-SP PLUS),BARRIX(배릭스), BARRIWEL PLUS(배리웰 PLUS)",기타,척추경막외 유착방지제
+BM2101QT,삼성,"MEDICLORE(메디클로), INFENSE(인펜스), INTERBARRIER(인터베리어)",기타,척추경막외 유착방지제
+BM2101QT,세브란스,Mediclore(1.5cc),기타,척추경막외 유착방지제
+BM2101QT,세브란스,Mediclore(1cc),기타,척추경막외 유착방지제
+BM2101QT,세브란스,Mediclore(3cc),기타,척추경막외 유착방지제
+BM2101QT,세브란스,Mediclore(5cc),기타,척추경막외 유착방지제
+BF0100VD,세브란스,InterBlock 1.5ml,기타,척추경막외 유착방지제
+BF0100VD,세브란스,InterBlock 3ml,기타,척추경막외 유착방지제
+BF0100VD,세브란스,InterBlock 5ml,기타,척추경막외 유착방지제
+BL7351GC,세브란스,"Anchor Plate System, 20L-MP-L13",기타,치과교정용 PLATE & 고정장치
+BL7351GC,세브란스,"Anchor Plate System, 20L-MP-U13",기타,치과교정용 PLATE & 고정장치
+BJ4503BM,삼성,OPTICROSS CORONARY IMAGING CATHETER,기타,혈관내영상카테타
+BJ4503BM,세브란스,OptiCross Coronary Imaging Catheter,기타,혈관내영상카테타
+BJ4504JT,세브란스,EAGLE EYE IVUS CATHETER (85900P),기타,혈관내영상카테타
+BJ4505BM,삼성,OPTICROSS HD CORONARY IMAGING CATHETER,기타,혈관내영상카테타
+BJ4505BM,세브란스,Opticross HD Imaging Cath,기타,혈관내영상카테타
+BJ4504BM,삼성,OPTICROSS 18 PERIPHERAL IMAGING CATHETER,기타,혈관내영상카테타
+BJ4504BM,세브란스,"Opticross18 Peripheral Imaging Cath 0.018"", 30MHZ",기타,혈관내영상카테타
+BM5012CD,삼성,CICA-CARE,기타,흉터관리재료
+BM5012CD,세브란스,Silastic Gel Sheet (CICA-CARE)(12*15cm)(),기타,흉터관리재료
+BM5016CD,삼성,CICA-CARE GEL,기타,흉터관리재료
+BM5016CD,세브란스,Cica-care Gel(15g),기타,흉터관리재료
+BM5001VF,서울대,REMESCAR,흉터관리재료,기타
+BM5001VF,아산,REMESCAR,흉터관리재료,기타
+BM5003XH,서울대,STRATAXRT,흉터관리재료,기타
+BM5001XH,세브란스,StrataDerm(10g),기타,흉터관리재료
+BM5002XH,서울대,STRATAMED,흉터관리재료,기타
+BM5001DP,삼성,KELO-COTE TOPICAL GEL,기타,흉터관리재료
+BM5001DP,세브란스,Kelo-Cote Topical Gel(Silicone;15G),기타,흉터관리재료
+BM5001DP,세브란스,Kelo-Cote Topical Gel(Silicone;60G),기타,흉터관리재료
+BM5002DP,삼성,켈로코트 실리콘 스프레이,기타,흉터관리재료
+BM5002DP,세브란스,Kelo-Cote Spray(100ml),기타,흉터관리재료
+BM5002DP,세브란스,kelo-Cote Spray(50ml),기타,흉터관리재료
+BM5001SP,삼성,KELO-COTE SOLAIRE,기타,흉터관리재료
+BM5001SP,세브란스,Kelo-Cote Solaire(15g),기타,흉터관리재료
+BM5001SH,삼성,PROSIL,기타,흉터관리재료
+BM5001SH,세브란스,Prosil(17g),기타,흉터관리재료
+BM5001SH,세브란스,Prosil(4.25g),기타,흉터관리재료
+BM5002ML,삼성,DERMATIX ULTRA GEL(더마틱스 울트라 겔),기타,흉터관리재료
+BM5002ML,세브란스,Dermatix Ultra Gel(더마틱스 울트라 겔)(15g),기타,흉터관리재료
+BM5002ML,세브란스,Dermatix Ultra Gel(더마틱스 울트라 겔)(7g),기타,흉터관리재료
+BM5002ML,세브란스,Dermatix Ultra Gel(더마틱스 울트라 겔)/30g,기타,흉터관리재료
+BM5001ZD,세브란스,실덤 스카 젤(Silderm Dual Action Scar Gel)(15g),기타,흉터관리재료
+BM5001RX,서울대,NEWGEL,흉터관리재료,기타
+BM5001RX,아산,NEWGEL,흉터관리재료,기타
+BM5001RX,서울성모,"New Gel 2.5Cm*15.2Cm,Beige (New Medical Technology Inc)",흉터관리재료,기타
+BM5036CU,서울대,스카픽스,흉터관리재료,기타
+BM5036CU,아산,스카픽스,흉터관리재료,기타
+BM5002RX,서울대,NEWGEL+E,흉터관리재료,기타
+BM5006SH,삼성,BIODERM POST-OP HYDROGEL,기타,흉터관리재료
+BM5006SH,세브란스,BioDerm Post-Op Hydrogel (45g),기타,흉터관리재료
+BM5001ED,서울대,"스카클리닉(SCARCLINIC), 스카클리닉 클리어(SCARCLINIC CLEAR), MEDITOUCH SCAR(메디터치 스카), SCAR CLN.SHEET, 스카씨엘엔 시트, 시카다미아 시트(CICA-DAMIA SHEET)",흉터관리재료,기타
+BM5002GJ,세브란스,Scarsense Alpha 4*15*1mm,기타,흉터관리재료
+BM5001BF,서울대,레노스카반창고,흉터관리재료,기타
+BM5001BF,서울성모,레노스카반창고 4*17Cm  (Cobuild(코빌드)),흉터관리재료,기타
+BM5001BF,서울성모,레노스카반창고 4*12Cm  (Cobuild(코빌드)),흉터관리재료,기타
+BM5001BF,서울성모,레노스카반창고 4*9Cm  (Cobuild(코빌드)),흉터관리재료,기타
+BM5005JQ,삼성,MEPIFORM ULTRA SCAR GEL (메피폼 울트라 스카젤),기타,흉터관리재료
+BM5005JQ,세브란스,Mepiform Ultra Scar Gel 15g,기타,흉터관리재료
+BM5005BF,세브란스,Rhenoscar Gel(레노스카 겔) 15G,기타,흉터관리재료
+BM5004SO,서울대,베스트 스카퓨어 플러스 실리콘 겔,흉터관리재료,기타
+BM5003OH,세브란스,Dermlin Paste 10g,기타,피부보호제
+BM5003OH,세브란스,Dermlin Paste 20g,기타,피부보호제
+BM5003OH,세브란스,Dermlin Paste 2g,기타,피부보호제
+BM5003OH,세브란스,Dermlin Paste 5g,기타,피부보호제
+BM5001HP,삼성,ZEROID INTENSIVE CREAM MD,기타,피부보호제
+BM5001HP,삼성,ZEROID INTENSIVE CREAM MD,기타,피부보호제
+BM5001HP,세브란스,Zeroid Intensive Cream MD 160ml,기타,피부보호제
+BL3001QU,삼성,MDEAL SEAL MOISTURE BARRIER,기타,피부보호제
+BM5002LZ,삼성,아토베리어 로션 MD,기타,피부보호제
+BM5002LZ,세브란스,아토베리어 로션 MD 300g,기타,피부보호제
+BM5001LZ,삼성,아토베리어 크림 MD,기타,피부보호제
+BM5001LZ,세브란스,아토베리어 크림 MD 160g,기타,피부보호제
+BM3001RQ,서울대,"NDA PLUS, ECO AT GEL, SURGI STAR",피부보호제,기타
+BM3001RQ,아산,NDA PLUS,피부보호제,기타
+BM5001LT,세브란스,Regensta G Cream 100ml,기타,피부보호제
+BM2000SB,세브란스,스카젠K 20ml,기타,피부보호제
+BM5002QT,삼성,이지듀MD 크림,기타,피부보호제
+BM5002YY,세브란스,Dermaguard 10ml,기타,피부보호제
+BM5000DK,삼성,인트린직 아이비 젤 MD,기타,피부보호제
+BM5000DK,세브란스,인트린직 아이비 젤 MD,기타,피부보호제
+BM5005LZ,삼성,에스트라 아토베리어 잇칭 크림 엠디,기타,피부보호제
+BM5005LZ,세브란스,에스트라 아토베리어 잇칭 크림 엠디,기타,피부보호제
+BM5000PI,삼성,RHINOHEAL,기타,피부보호제
+BM5000PI,세브란스,Rhinoheal 10g,기타,피부보호제
+BM5005QT,삼성,"이지듀 MD 리젠 크림, EASYDEW MD REGEN CREAM",기타,피부보호제
+BM5005QT,세브란스,이지듀MD 리젠크림 150g,기타,피부보호제
+BM5008LJ,서울대,MICRODYN PREP,피부보호제,기타
+BM5004HP,삼성,제로이드 루트힐 모이스처라이저 엠디(ZEROID ROOTHEAL MOISTURIZER MD),기타,피부보호제
+BM5004HP,세브란스,제로이드 루트힐 Moisturizer MD 100g,기타,피부보호제
+BM5003DY,서울대,"S-CUDY, HYLACELL S, 히라셀 S",피부보호제,기타
+BM5006BF,삼성,BISIL GEL,기타,피부보호제
+BM5025SO,세브란스,메디솝 바디쉴드 크림 MD,기타,피부보호제
+BM5002VU,삼성,셀퓨전씨 엑스퍼트 배리덤 쉴드 크림 엠디,기타,피부보호제
+BM5004VU,서울대,셀퓨전씨 엑스퍼트 배리덤 센서티브 쉴드 크림 엠디,피부보호제,기타
+BM5014RQ,세브란스,Surgi Star Plus(써지스타 플러스) - 2.5g,기타,피부보호제
+BM5001VB,삼성,JUC SPRAY DRESSING,기타,피부보호제
+BM5001VB,세브란스,JUC Spray Dressing,기타,피부보호제
+BJ4321DU,삼성,VENASEAL CLOSURE SYSTEM,기타,시아노아크릴레이트를 이용한 복재정맥 폐색술용
+BJ4321DU,세브란스,VENASEAL CLOSURE SYSTEM 전규격,기타,시아노아크릴레이트를 이용한 복재정맥 폐색술용
+BJ4321DU,세브란스,Venaseal Closure System Straight,기타,시아노아크릴레이트를 이용한 복재정맥 폐색술용
+BM5000AE,삼성,SCARGEN,기타,필름 드레싱류
+BM5000AE,세브란스,Scargen 0.3g,기타,필름 드레싱류
+BM5000AE,세브란스,Scargen 0.9g,기타,필름 드레싱류
+BB3001BP,삼성,HISTOACRYL 1050060,기타,내시경적 식도 또는 위 정맥류 치료용/(비흡수성)색전물질
+BB3001BP,세브란스,HISTOACRYL L( 0.5mm),기타,내시경적 식도 또는 위 정맥류 치료용/(비흡수성)색전물질
+BTS01016,서울대,IMPLANT ALLODERM(SELECT),동종진피,기타
+BTS01016,아산,IMPLANT ALLODERM(SELECT),동종진피,기타
+BTS01016,서울성모,"Implant Alloderm(Select) 2*4Cm,1.2-2.0mm(Medium) 141808 (Lifecell Corporation)",동종진피,기타
+BTS01016,서울성모,"Implant Alloderm(Select) 1*2Cm,1.2-2.0mm 141802 (Lifecell Corporation)",동종진피,기타
+BTS01019,서울대,MEGADERM,동종진피,기타
+BTS01019,아산,MEGADERM,동종진피,기타
+BTS01019,서울성모,MegaDerm 0.3~0.6mm*1*1Cm  (엘엔씨바이오),동종진피,기타
+BTS01019,서울성모,MegaDerm 0.6~1.5mm*1*1Cm  (엘엔씨바이오),동종진피,기타
+BTS01019,서울성모,MegaDerm 3~4mm*1*1Cm  (엘엔씨바이오),동종진피,기타
+BTS01019,서울성모,MegaDerm 1.5~2.3mm*1*1Cm  (엘엔씨바이오),동종진피,기타
+BTS01013,서울대,CGDERM IMPLANT,동종진피,기타
+BTS01013,아산,CGDERM IMPLANT,동종진피,기타
+BTS01024,서울대,DERMACELL(MESHED/UNMESHED),동종진피,기타
+BTS01024,아산,DERMACELL(MESHED/UNMESHED),동종진피,기타
+BTS01115,서울대,CGDERM ONE-STEP,동종진피,기타
+BTS01115,아산,CGDERM ONE-STEP,동종진피,기타
+BTS01115,서울성모,"Cgderm One-Step Cm²,All Size  (CGBio(시지바이오))",동종진피,기타
+BTS01414,서울대,"BELLACELL HD(벨라셀 에이치디), SUREDERM HD(슈어덤 에이치디), SUREDERM HD UROMAX(슈어덤 에이치디유로맥스), BELLACELL HD R(벨라셀 에이치디 알), SUREDERM UROMAX GOLD(슈어덤 유로맥스 골드)",동종진피,기타
+BTS01414,아산,"BELLACELL HD (벨라셀 에이치디), SUREDERM HD (슈어덤 에이치디), SUREDERM HD UROMAX (슈어덤 에이치디 유로맥스)",동종진피,기타
+BTS01414,서울성모,"Bellacell (Hd, Hd R),  Surederm(Hd, Hd Uromax, Uromax Gold)  Cm²,All Size  (Hansbiomed(한스바이오메드))",동종진피,기타
+BTS01097,서울대,SCDERM,동종진피,기타
+BTS01097,아산,SCDERM,동종진피,기타
+BTS01514,서울대,"SUREDERM BCS, SUREDERM REPAIR",동종진피,기타
+BTS01514,아산,"SUREDERM BCS, SUREDERM REPAIR",동종진피,기타
+BTS01514,서울성모,"Surederm BCS, Surederm Repair ø50mm,All Size Circle (Hansbiomed(한스바이오메드))",동종진피,기타
+BTS01514,서울성모,"Surederm BCS, Surederm Repair ø30mm,All Size Circle (Hansbiomed(한스바이오메드))",동종진피,기타
+M1019011,삼성,ECO IV FILTER LINE,기타,IV IN LINE FILTER(5㎛)
+BM2612CD,서울대,VERSAJET II HYDROSURGERY HANDPIECE,변연절제술용 절삭기,기타
+BM2612CD,아산,VERSAJET II HYDROSURGERY HANDPIECE,변연절제술용 절삭기,기타
+BM2612CD,서울성모,Versajet Ⅱ Hydrosurgery Handpiece All Size  (Smith&Nephew Inc.),변연절제술용 절삭기,기타
+BC1203TS,삼성,CHRISOFIX WRIST SPLINTS 2,기타,보조기
+BC1231ZA,서울대,EBO GRIP,보조기,기타
+BC1231ZA,아산,EBO GRIP,보조기,기타
+BC1231ZA,서울성모,EBO Grip Ostomy Brace All Size . (Medaide),보조기,기타
+BC1204HT,서울대,EZ RAP ABDO BACK BRACE,보조기,기타
+BC1204HT,아산,EZ RAP ABDO BACK BRACE (7단 THIN-S),보조기,기타
+BC1204HT,서울성모,EZ Rap Abdo Back Brace(5단) All Size  (Doctor Supply),보조기,기타
+BC1201VP,삼성,PHILADELPHIA TRACHEOTOMY COLLAR,기타,보조기
+BC1101VP,서울대,REBOUND AIR WALKER,보조기,기타
+BC1101VP,아산,REBOUND AIR WALKER,보조기,기타
+BC1201JU,삼성,압박용밴드,기타,보조기
+BC1200BN,삼성,PYNG PELVIC STABILIZATION DEVICES,기타,보조기
+BC1200BN,세브란스,T-PODR (Pyng Pelvic Devices),기타,보조기
+BC1203GA,세브란스,Uni Armboard L,기타,압박고정용 치료재료
+BC1203GA,세브란스,Uni Armboard M,기타,압박고정용 치료재료
+BC1203GA,세브란스,Uni Armboard S,기타,압박고정용 치료재료
+BC1230XX,서울대,아트압박용밴드,압박고정용 치료재료,기타
+BC1230XX,아산,아트압박용밴드,압박고정용 치료재료,기타
+BC1230XX,서울성모,아트압박용밴드 All Size[Neck Style(Free)] CN8 (Art Meditech),압박고정용 치료재료,기타
+BC1230XX,서울성모,아트압박용밴드 All Size CN7 (Art Meditech),압박고정용 치료재료,기타
+BC1230XX,서울성모,아트압박용밴드 All Size CN7 Plus (Art Meditech),압박고정용 치료재료,기타
+BC1200EX,삼성,DS EASY ARM BOARD,기타,압박고정용 치료재료
+BC1200SE,서울대,CAS,압박고정용 치료재료,기타
+BC1200SE,아산,CAS,압박고정용 치료재료,기타
+BC1200SE,서울성모,CAS all size  (SH Medical),압박고정용 치료재료,기타
+BC1000ED,서울대,UMEUS ACTIVE,압박고정용 치료재료,기타
+BC1000ED,서울성모,Umeus Active All Size  (Tytex A/S),압박고정용 치료재료,기타
+BC1000ED,서울성모,Umeus Active-0 All Size  (Tytex A/S),압박고정용 치료재료,기타
+BC1000ED,서울성모,Umeus Active-1 All Size  (Tytex A/S),압박고정용 치료재료,기타
+BC1000ED,서울성모,Umeus Active-2 All Size  (Tytex A/S),압박고정용 치료재료,기타
+BJ4841MG,삼성,NAVILLOON-E,기타,풍선카테터 부비동/이관 성형술용
+BJ4841MG,세브란스,Navilloon-E 3.3*20*6mm,기타,풍선카테터 부비동/이관 성형술용
+BJ4841ZI,서울대,EANOLOON DILATION SYSTEM,풍선카테터 부비동/이관 성형술용,기타
+BJ4841ZI,서울성모,"Eanoloon Dilation System 6.0*20mm, Balloon Catheter + Injet Inflator GEDS-06-020-050 (Genoss Co.Ltd)",풍선카테터 부비동/이관 성형술용,기타
+BC8101FF,서울대,"티앤알 PSI 플러스, 벨라포어 PSI 플러스","흡수성 CRANIOFACIAL IMPLANTS(3D 프린터 이용, 환자 맞춤형)",기타
+BC8101FF,아산,"티앤알 PSI 플러스, 벨라포어 PSI 플러스","흡수성 CRANIOFACIAL IMPLANTS(3D 프린터 이용, 환자 맞춤형)",기타
+BC0301QT,서울대,NOVOSIS,재조합골형성단백질(RHBMP-2) 함유 골이식재,기타
+BC0301QT,아산,NOVOSIS,재조합골형성단백질(RHBMP-2) 함유 골이식재,기타
+BC0301QT,서울성모,"Novosis All Size,0.5mg  (CGBio(시지바이오))",재조합골형성단백질(RHBMP-2) 함유 골이식재,기타
+BC0301QT,서울성모,"Novosis All Size,1.0mg  (CGBio(시지바이오))",재조합골형성단백질(RHBMP-2) 함유 골이식재,기타
+BC0301QT,서울성모,"Novosis All Size,,3.0mg  (CGBio(시지바이오))",재조합골형성단백질(RHBMP-2) 함유 골이식재,기타
+BC0301AW,삼성,INFUSE RHBMP-2 BONE GRAFT,기타,재조합골형성단백질(RHBMP-2) 함유 골이식재
+BC0301AW,세브란스,Infuse RHBMP-2 Bone Graft 07cc,기타,재조합골형성단백질(RHBMP-2) 함유 골이식재
+BC0301AW,세브란스,Infuse RHBMP-2 Bone Graft 1.4cc,기타,재조합골형성단백질(RHBMP-2) 함유 골이식재
+BC0301AW,세브란스,Infuse RHBMP-2 Bone Graft 2.8cc,기타,재조합골형성단백질(RHBMP-2) 함유 골이식재
+BC0301MB,서울대,NOVOSIS TRAUMA,재조합골형성단백질(RHBMP-2) 함유 골이식재,기타
+BC0301MB,아산,NOVOSIS TRAUMA,재조합골형성단백질(RHBMP-2) 함유 골이식재,기타
+K9201110,삼성,GOD'S HAND S,기타,비침습적 지혈용
+K9206017,삼성,에스비밴드,기타,비침습적 지혈용
+K9206039,삼성,SECUEX,기타,비침습적 지혈용
+K9206040,삼성,STEPTY,기타,비침습적 지혈용
+K9205140,삼성,Q-GUARD INTERVENTIONAL HEMOSTATIC PAD,기타,비침습적 지혈용
+K9205026,삼성,CLO-SUR PLUS P.A.D,기타,비침습적 지혈용
+K9205076,삼성,GLYKO SL,기타,비침습적 지혈용
+K9205031,삼성,NEPTUNE PAD,기타,비침습적 지혈용
+K9205036,삼성,INNOSEAL,기타,비침습적 지혈용
+K9205029,삼성,QUIKCLOT HEMOSTATIC DRESSINGS,기타,비침습적 지혈용
+K9205088,삼성,STANPAD,기타,비침습적 지혈용
+K9205049,삼성,KLOTPAD,기타,비침습적 지혈용
+K9205638,삼성,"DUAL INTERVEN DIAGNOSIS, DUAL INTERVEN CON, DUAL TULIP, DUAL SEAL",기타,비침습적 지혈용
+K9205337,삼성,KIONOID,기타,비침습적 지혈용
+K9205042,삼성,J WAVE,기타,비침습적 지혈용
+K9205250,삼성,M-CLOT,기타,비침습적 지혈용
+BC0011KV,세브란스,Precice Screw,기타,골수 내 하지길이 자성조절 연장술용
+BC0010KV,세브란스,Precice Nail,기타,골수 내 하지길이 자성조절 연장술용
+BC0012KV,세브란스,Precice Endcap,기타,골수 내 하지길이 자성조절 연장술용
+BM0010LV,삼성,GUIDE SHEATH KIT,기타,기관지내시경초음파 가이드시스 KIT
+BM0013LV,삼성,GUIDE SHEATH KIT 2 (생검브러쉬 미포함),기타,기관지내시경초음파 가이드시스 KIT
+BM0013LV,세브란스,Guide Sheath Kit 2(K-402),기타,기관지내시경초음파 가이드시스 KIT
+BC8200HO,삼성,MCB,기타,"정형용품 IMPLANTS(3D 프린터 이용, 환자 맞춤형)"
+BC8200QH,삼성,PRIMARY-M,기타,"정형용품 IMPLANTS(3D 프린터 이용, 환자 맞춤형)"
+BC8200QH,세브란스,Primary-M Titanium Hybrid,기타,"정형용품 IMPLANTS(3D 프린터 이용, 환자 맞춤형)"
+BC8200QH,세브란스,Primary-M Titanium Solid,기타,"정형용품 IMPLANTS(3D 프린터 이용, 환자 맞춤형)"
+BL9101EU,삼성,ANI SENSOR V1 PLUS,기타,전신마취 중 ANI 감시용
+BL9101EU,세브란스,ANI Sensor V1 Plus,기타,전신마취 중 ANI 감시용
+BJ4330DG,삼성,FLEBOGRIF,기타,경피적 기계화학 정맥폐색술용
+BM0004LV,삼성,VIZISHOT,기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0004LV,세브란스,Vizishot (EBUS-TBNA Aspiration Needle)(NA-201SX-4022),기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0006LV,서울대,PERIVIEW FLEX,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용",기타
+BM0002BM,삼성,"EXPECT EUS-FNA, ACQUIRE EUS-FNB",기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0002BM,세브란스,"Acquire EUS Needle, M00555540, 22G",기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0002BM,세브란스,"Acquire EUS Needle, M00555560, 25G",기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0006OQ,삼성,ECHOTIP ULTRA ENDOSCOPIC ULTRASOUND NEEDLE,기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0006OQ,세브란스,"ECHOTIP ULTRA ENDOSCOPIC ULTRASOUND NEEDLE, ECHO-19",기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0008OQ,삼성,ECHOTIP PROCORE HD ULTRASOUND BIOPSY NEEDLE,기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0008OQ,세브란스,"ECHOTIP PROCORE HD ULTRASOUND BIOPSY NEEDLE, ECHO-HD-22-C, 22G",기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0007LV,서울대,EZ SHOT 3 PLUS,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용",기타
+BM0007LV,아산,EZ SHOT 3 PLUS,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용",기타
+BM0007LV,서울성모,EZ Shot 3 Plus  All Size  (Olympus Medical Systems Corporation),"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용",기타
+BM0001TJ,서울대,EUS NEEDLE,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용",기타
+BM0001TJ,아산,EUS NEEDLE,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용",기타
+BM0001TJ,서울성모,"EUS Needle All Size  (Micro-Tech (Nanjing) Co., Ltd.)","내시경 초음파를 이용한 세침흡인술용, 경벽배액술용",기타
+BM0000KW,삼성,일회용내시경생검용기구,기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0001QM,삼성,CLEARTIP,기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0001QM,세브란스,"CLEAR TIP,FM-CTA014NCO,2*728MM, PTFE",기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0005LV,삼성,VIZISHOT2,기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0005LV,세브란스,"Vizishot2 (21G),NA-U401SX-4021",기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM0005LV,세브란스,"Vizishot2 (22G),NA-U401SX-4022",기타,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용"
+BM2203IE,서울대,OTOPORE,EAR PACKING용(흡수성),기타
+BK5200BM,세브란스,Rezum Delivery Device,기타,수증기를 이용한 경요도 전립선 절제술용
+BM2020BN,세브란스,Urolift System,기타,전립선 결찰술용 이식형 결찰사
+FZ689,삼성,언어치료,이학요법료(물리치료료),검사료
+EZ917,삼성,구취측정,검사료,치과 처치 및 수술료
+EZ918,삼성,치아우식활성도검사,검사료,치과 처치 및 수술료
+EZ919,삼성,"타액검사[분비율, 점조도, PH, 완충기능검사]",검사료,치과 처치 및 수술료
+EZ919,서울성모,타액분비기능검사,검사료,치과 처치 및 수술료
+EZ991,세브란스,"비]기관지내시경 초음파(EBUS,세침흡인술포함)(병변2개이하)",초음파 영상료,초음파 검사료
+EZ991,세브란스,"비]기관지내시경 초음파(EBUS,세침흡인술포함)(병변3개이상)(노991)",초음파 영상료,초음파 검사료
+EZ992,세브란스,내시경초음파 유도하 세침흡인·생검(노992),초음파 영상료,초음파 검사료
+EZ992,세브란스,초음파 내시경하 표식자 삽입술(노992),초음파 영상료,초음파 검사료
+KZ001,세브란스,"알레르겐 면역요법(1종 주사,1회)(모1)",처치 및 수술료,주사료
+KZ003,세브란스,제바린 방사면역치료(모3),양전자단층촬영료(PET),주사료
+MX033,세브란스,체외자기장 요실금치료(1일당)(서33),검사료,이학요법료(물리치료료)
+MZ004,세브란스,이명 재훈련 치료(재진)(소4),검사료,이학요법료(물리치료료)
+MZ004,세브란스,이명 재훈련 치료(집단)(소4),검사료,이학요법료(물리치료료)
+MZ004,세브란스,이명 재훈련 치료(초진)(소4),검사료,이학요법료(물리치료료)
+MZ004,세브란스,이명검사 및 이명감소치료(치료용CD 처방 포함)(소4),검사료,이학요법료(물리치료료)
+MZ006,세브란스,언어치료비(단순)(소6),검사료,이학요법료(물리치료료)
+MZ006,세브란스,언어치료비(복잡)(소6),검사료,이학요법료(물리치료료)
+MZ006,세브란스,음성언어치료비(회당)(소6),검사료,이학요법료(물리치료료)
+MZ006,세브란스,청각장애용 언어치료(소6),검사료,이학요법료(물리치료료)
+MZ007,세브란스,신장분사치료(소7),처치 및 수술료,이학요법료(물리치료료)
+MZ009,세브란스,"전산화 인지재활치료(주의, 기억)(소9)",처치 및 수술료,이학요법료(물리치료료)
+QZ903,아산,인슐린종에서 내시경초음파 유도 고주파열치료술,기타,처치 및 수술료
+UZ001,삼성,보철물 장착을 위한 전단계로 실시하는 Post Core,치과의 보철료,치과 처치 및 수술료
+UZ001,삼성,보철물 장착을 위한 전단계로 실시하는 Post Core,치과의 보철료,치과 처치 및 수술료
+UZ001,삼성,보철물 장착을 위한 전단계로 실시하는 Post Core,치과의 보철료,치과 처치 및 수술료
+UZ001,삼성,보철물 장착을 위한 전단계로 실시하는 Post Core,치과의 보철료,치과 처치 및 수술료
+UZ004,삼성,인레이(Inlay) 및 온레이(Onlay) 간접충전(금 등을 사용한 충전치료),치과의 보철료,치과 처치 및 수술료
+UZ004,삼성,인레이(Inlay) 및 온레이(Onlay) 간접충전(금 등을 사용한 충전치료),치과의 보철료,치과 처치 및 수술료
+UZ004,삼성,인레이(Inlay) 및 온레이(Onlay) 간접충전(금 등을 사용한 충전치료),치과의 보철료,치과 처치 및 수술료
+UZ004,삼성,인레이(Inlay) 및 온레이(Onlay) 간접충전(금 등을 사용한 충전치료),치과의 보철료,치과 처치 및 수술료
+UZ042,삼성,교합장치-교합안정장치,치과의 보철료,치과 처치 및 수술료
+QZ965,삼성,열처리된 우유/계란을 이용한 경구면역요법,기타,처치 및 수술료
+EZ775,삼성,관절계를 이용한 무릎관절인대검사,기타,검사료
+TX011,아산,가상현실기반 소프트웨어를 이용한 뇌졸중 환자의 시지각 학습훈련,처치 및 수술료,기타
+BC0101IE,아산,ORTHOBLAST II PASTE (3CC),인체조직유래 2차 가공뼈,기타
+BC0101UH,아산,"OSG DBM SYRINGE, ACCEL BONE SYRINGE",인체조직유래 2차 가공뼈,기타
+BC0101UH,서울성모,"OSG DBM Syringe,Accel Bone Syringe 1cc ODS 1 (Ossgen)",인체조직유래 2차 가공뼈,기타
+BC0101UH,서울성모,"OSG DBM Syringe,Accel Bone Syringe 5cc ODS 5 (Ossgen)",인체조직유래 2차 가공뼈,기타
+BC0101UH,서울성모,"OSG DBM Syringe,Accel Bone Syringe 3cc ODS 3 (Ossgen)",인체조직유래 2차 가공뼈,기타
+BC0102KV,아산,ALLOMATRIX CANCELLOUS BONE PUTTY,인체조직유래 2차 가공뼈,기타
+BC0102KV,서울성모,Allomatrix Cancellous Bone Putty 5CC (Wright Medical Technology Inc),인체조직유래 2차 가공뼈,기타
+BC0102QT,아산,"BONGENER, CGDBM DEEP, EL FUSE INJECTABLE",인체조직유래 2차 가공뼈,기타
+BC0103KV,서울성모,Allomatrix DR Bone Putty 3CC (Wright Medical Technology Inc),인체조직유래 2차 가공뼈,기타
+BC0105AW,아산,GRAFTON DBM PUTTY,인체조직유래 2차 가공뼈,기타
+BC0105AW,서울성모,"Grafton DBM-Putty 1ml T43102INT (Medtronic Sofamor Danek USA,Inc)",인체조직유래 2차 가공뼈,기타
+BC0105AW,서울성모,"Grafton DBM-Putty 2.5ml T43103INT (Medtronic Sofamor Danek USA,Inc)",인체조직유래 2차 가공뼈,기타
+BC0105AW,서울성모,"Grafton DBM-Putty 5ml T43105INT (Medtronic Sofamor Danek USA,Inc)",인체조직유래 2차 가공뼈,기타
+BC0301BU,아산,BIO BMP2,재조합골형성단백질(RHBMP-2) 함유 골이식재,기타
+BC0301KJ,아산,NOVOSIS DENT,재조합골형성단백질(RHBMP-2) 함유 골이식재,기타
+BC0301KJ,서울성모,Novosis Dent 0.25mg BMPGM025 (CGBio(시지바이오)),재조합골형성단백질(RHBMP-2) 함유 골이식재,기타
+BC1000SG,아산,마노,압박고정용 치료재료,기타
+BC1000VO,아산,EX BAND,압박고정용 치료재료,기타
+BC1200GC,삼성,BANDAGE,기타,압박고정용 치료재료
+BC1201JO,아산,TONIC BAND,압박고정용 치료재료,기타
+BC1202VP,서울성모,의료보조기-Miami J Collar All Size . (Ossur Hf),보조기,기타
+BC1204SG,삼성,PACIFIKO,기타,압박고정용 치료재료
+BC1205HT,아산,EZ RAP ANKLE SPLINT,압박고정용 치료재료,기타
+BC1205ZA,아산,EBO GRIP,압박고정용 치료재료,기타
+BC1205ZA,서울성모,EBO Grip All Size  (Medaide),압박고정용 치료재료,기타
+BC1208HT,서울성모,Ez Rap PT Belt All Size  (Doctor Supply),보조기,기타
+BC1215HT,아산,EZ RAP BRACE,보조기,기타
+BC1215HT,서울성모,"EZ Rap Brace,Hip All Size  (Doctor Supply)",보조기,기타
+BC1215HT,서울성모,"EZ Rap Brace,Shoulder All Size  (Doctor Supply)",보조기,기타
+BC1215HT,서울성모,"EZ Rap Brace,Elbow Kool All Size  (Doctor Supply)",보조기,기타
+BC1215HT,서울성모,Ez Rap Brace[Knee 353] Free  (Doctor Supply),보조기,기타
+BC1232ZA,아산,EBO GRIP BB PLUS,보조기,기타
+BC1232ZA,서울성모,EBO Grip BB Plus All Size  (Medaide),보조기,기타
+BC7002AT,아산,SYNPOR ORBITAL FLOOR PLATE,CRANIOFACIAL IMPLANTS,기타
+BC7009BW,아산,MEDPOR TITAN IMPLANT,CRANIOFACIAL IMPLANTS,기타
+BC7009BW,서울성모,Medpor Titan Implant 38*50*1.6mm 81028  (Stryker Leibinger Gmbh&Co.Kg),CRANIOFACIAL IMPLANTS,기타
+BC8000AT,아산,PATIENT SPECIFIC CRANIAL IMPLANT,CRANIOFACIAL IMPLANTS,기타
+BC8000MC,아산,PEEK PSI SYSTEM,CRANIOFACIAL IMPLANTS,기타
+BC8000QH,아산,PRIMARY,CRANIOFACIAL IMPLANTS,기타
+BC8001QH,아산,PRIMARY-Z,CRANIOFACIAL IMPLANTS,기타
+BC8003ZP,서울성모,두개골성형재료[Peek Cranial Implant] All Size  (Osteonic),CRANIOFACIAL IMPLANTS,기타
+BC8007QH,아산,PRIMARY-PBH,CRANIOFACIAL IMPLANTS,기타
+BE4202LF,서울성모,Ascension Pyrodisk All Size  (Ascension Orthopedics Inc),기타 관절치환용 재료,기타
+BF0004AT,서울성모,Prodisc-C All Size  (Centinel Spine Inc.),척추고정용,기타
+BF0004AW,아산,Prestige Cervical Disc System,척추고정용,기타
+BF0004AW,서울성모,Prestige Cervical Disc System All Size  (Medtronic Sofamor Danek Manufacturing),척추고정용,기타
+BF0100LQ,서울성모,"Hyvixel 3ml HMAA30BC (Hanmi Science Co.,Ltd.)",척추경막외 유착방지제,기타
+BF0101VT,아산,하이배리(HIBARRY),척추경막외 유착방지제,기타
+BF0101WC,삼성,"엑스블럭(XBLOCK)1.5, 엑스블럭(XBLOCK)3, 엑스블럭(XBLOCK)5, 엑스블럭(XBLOCK)10, 엑스블럭C(XBLOCK-C), 엑스블럭S(XBLOCK-S), 큐블럭(QBLOCK)1.5, 큐블럭(QBLOCK)3, 큐블럭(QBLOCK)5, 큐블럭(QBLOCK)10, 큐블럭C(QBLOCK-C), 큐블럭S(QBLOCK-S),",기타,척추경막외 유착방지제
+BH3102BZ,서울성모,Lamitrode Lead All Size  (Abbott Medical),말초신경자극술용 치료재료,기타
+BH3202BZ,서울성모,Prodigy Patient Programmer (말초신경자극술)All Size  (St.Jude Medical),말초신경자극술용 치료재료,기타
+BI0201YX,아산,PRECIZON TORIC 565,조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0204EB,아산,ACRYSOF IQ TORIC NATURAL IOL(T2-T5),조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0204HY,서울성모,(연성)Artis Symbiose Plus All Size  (Cristalens Industrie),조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0205EB,아산,ACRYSOF IQ TORIC NATURAL IOL (T6-T9),조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0208LN,아산,"TECNIS SYNERGY OPTIBLUE IOL, TECNIS SYNERGY OPTIBLUE IOL WITH TECNIS SIMPLICITY DELIVERY SYSTEM",조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0208LN,서울성모,(연성)Tecnis Synergy Optiblue Iol With Tecnis Simplicity Delivery System All Size  (Johnson & Johnson Vision),조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0209EB,아산,ACRYSOF IQ VIVITY EXTENDED VISION IOL,조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0209LN,아산,"TECNIS SYNERGY TORIC II OPTIBLUE IOL, TECNIS SYNERGY TORIC II OPTIBLUE IOL WITH TECNIS SIMPLICITY DELIVERY SYSTEM",조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0209LN,서울성모,(연성)Tecnis Synergy Toric Ii Optiblue Iol With Tecnis Simplicity Delivery System All Size  (Johnson & Johnson Vision),조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0210EB,아산,ACRYSOF IQ VIVITY TORIC,조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0214LN,아산,테크니스 오디세이,조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0214LN,서울성모,"(연성)테크니스 오디세이 All Size  (Johnson & Johnson Surgical Vision, Inc.)",조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0215LN,아산,테크니스 오디세이 토릭,조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0215LN,서울성모,"(연성)테크니스 오디세이 토릭 All Size  (Johnson & Johnson Surgical Vision, Inc.)",조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0502PB,아산,RIBOFLAVIN SOLUTION,각막교차결합술용,기타
+BI0701PB,서울성모,Intacs Ring All Size (Addition Technology),각막내 링 삽입수술용(원추각막),기타
+BJ4301DU,아산,VNUS CLOSURE FAST,고주파 정맥내막폐쇄요법용,기타
+BJ4301DU,서울성모,"Vnus Closure Fast All Size  (Vnus Medical Technologies, INC.)",고주파 정맥내막폐쇄요법용,기타
+BJ4513LR,아산,DRAGONFLY CATHETER,관상동맥내 광학파 단층촬영용,기타
+BK3031BQ,아산,FLEXI-SEALS FMS & REPLACEMENT COLLECTION BAGS,변배출 밀폐시스템,기타
+BK3032BQ,아산,FLEXI-SEAL FECAL COLLECTION BAGS,변배출 밀폐시스템,기타
+BK7000RL,아산,아코반밴드,압박고정용 치료재료,기타
+BK7000RL,서울성모,"아코반밴드 All Size  (Jiangsu Dingshun Medical Products Co.,Ltd)",압박고정용 치료재료,기타
+BK7000VW,아산,RAPBAND,압박고정용 치료재료,기타
+BK7001QI,아산,Tubifast Purple,압박고정용 치료재료,기타
+BK7001QI,서울성모,"Tubifast Red Line, 3.5Cm*1M 2480 (Molnlycke Health Care)",압박고정용 치료재료,기타
+BK7001QI,서울성모,"Tubifast Green Line, 5Cm*1M 2481 (Molnlycke Health Care)",압박고정용 치료재료,기타
+BK7001QI,서울성모,"Tubifast Blue Line, 7.5Cm*1M 2482 (Molnlycke Health Care)",압박고정용 치료재료,기타
+BK7001QI,서울성모,"Tubifast Yellow Line, 10.75Cm*1M 2483 (Molnlycke Health Care)",압박고정용 치료재료,기타
+BK7100II,서울성모,Fine Fix Latex Free 2.5Cm*4m Fine Fix Latex Free 2.5cm*4m (Filmar S.R.L.),자착성(탄력)붕대,기타
+BK7101IK,서울성모,CEB Ideal Cohesive 6Cm*5M (Karl Otto Braun GMBH&CO.KG),자착성(탄력)붕대,기타
+BK7101IK,서울성모,CEB Ideal Cohesive 8Cm*5M (Karl Otto Braun GMBH&CO.KG),자착성(탄력)붕대,기타
+BK7101IK,서울성모,CEB Ideal Cohesive 10Cm*5M (Karl Otto Braun GMBH&CO.KG),자착성(탄력)붕대,기타
+BK7101JE,아산,"MOLLELAST HAFT, LATEXFREE",자착성(탄력)붕대,기타
+BK7101JE,서울성모,"Mollelast Haft, Latexfree Mollelast Haft,4m*4Cm 89590 (Lohmann & Rauscher GmbH)",자착성(탄력)붕대,기타
+BK7101JE,서울성모,"Mollelast Haft, Latexfree Mollelast Haft,4m*10Cm 89593 (Lohmann & Rauscher GmbH)",자착성(탄력)붕대,기타
+BK7101JE,서울성모,"Mollelast Haft, Latexfree Mollelast Haft,4m*6Cm 89591 (Lohmann & Rauscher GmbH)",자착성(탄력)붕대,기타
+BK7101JE,서울성모,"Mollelast Haft, Latexfree Mollelast Haft,4m*8Cm 89592 (Lohmann & Rauscher GmbH)",자착성(탄력)붕대,기타
+BK7101JE,서울성모,"Mollelast Haft, Latexfree Mollelast Haft,4m*12Cm 89594 (Lohmann & Rauscher GmbH)",자착성(탄력)붕대,기타
+BK7101JE,서울성모,"Mollelast Haft, Latexfree Mollelast Haft,20m*10Cm 89598 (Lohmann & Rauscher GmbH)",자착성(탄력)붕대,기타
+BL3002EA,아산,NO STING BARRIER FILM 3345 3ML,OSTOMY용 ACCESSORY,기타
+BL3002EA,서울성모,"3M No Sting Barrier Film Foam,3ml 3345 (3M)",OSTOMY용 ACCESSORY,기타
+BL3005BQ,아산,ESENTA STING FREE ADHESIVE REMOVER WIPE,OSTOMY용 ACCESSORY,기타
+BL7001GC,서울성모,Dual-Top Anchor Screw All Size (Jaeil Medical Corporation),악안면 교정용,기타
+BL7351IO,아산,OMI ORTHODONTIC ANCHOR SYSTEM,치과교정용 PLATE & 고정장치,기타
+BL7601NM,아산,PRO ROOT MTA,치수복조 및 기타근관충전재(MTA),기타
+BL7601NM,서울성모,"Pro Root MTA 2g(0.5g 개별포장,4EA/PK) . (Dentsply Tulsa Dental)",기타근관충전재(MTA),기타
+BL8104YK,삼성,STRAUMANN SLA TISSUE LEVEL IMPLANT (STANDARD & TAPERED EFFECT TYPE),기타,치과임플란트 고정체-SANDBLASTED LARGE GRIT ACID ETCHING처리(SLA)
+BM0000NT,아산,ONENEEDLE,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용",기타
+BM0001BM,아산,EXPECT PULMONARY EBUS-TRAN,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용",기타
+BM0002MT,서울성모,EVIVA(Probe & Vaccum Set)[Handpiece] All Size  (Hologic Inc),유방 생검용,기타
+BM0004EE,아산,MAMMOTOME REVOLVE SYSTEM(PROBE & VACUUM SET),유방 생검용,기타
+BM0009OQ,아산,ECHOTIP PROCORE HD ULTRASOUND BIOPSY NEEDLE,"내시경 초음파를 이용한 세침흡인술용, 경벽배액술용",기타
+BM0600CA,서울성모,"Caresens Air, 바로잰 Fit 바로잰 Fit, 센서(35.2*19.2*5.0mm), 어플리케이터(49.8*51.8*73.3mm) CGM-ST-003 (i-Sens)",연속혈당측정용전극,기타
+BM2000RE,아산,"REOGEN, REOGEN H, ANTIBAC, ANTIVAC, ZEFLARU, ZEFLAUNO, QGEN, DEOSIN, DEOSIN 3",피부보호제,기타
+BM2002JQ,아산,MEPITAC,상처고정 및 보호용(카테터 고정용 제외),기타
+BM2003JQ,아산,MEPITAC(4CM*150CM),상처고정 및 보호용(카테터 고정용 제외),기타
+BM2300BN,아산,"TX1 MICRO TIP, TX2 MICRO TIP",경피적 초음파 건 절제술용 절삭기,기타
+BM2600AR,아산,POLYGEN,연조직 재건용,기타
+BM2600PY,아산,EUSRA RF ELECTRODE,인슐린종의 고주파 열치료용,기타
+BM2601RO,아산,비흡수성합성폴리머재료,연조직 재건용,기타
+BM2701LE,서울성모,Diode Laser-Cylindrical Diffuser All Size  (Ceramoptec Gmbh),의료용레이저조사기,기타
+BM3001DV,아산,ARTE SENSE 0.5ML,주름개선용 임플란트,기타
+BM3001DV,서울성모,Artesense-치료목적 0.7ml AC05125 (European Medical Contract Manufacturing B.V),주름개선용 임플란트,기타
+BM3201LM,아산,STAR BAND,정형용교정장치,기타
+BM3201RE,아산,ACEBAND,정형용교정장치,기타
+BM5000FF,삼성,"써지큐어, 써지엔젤, 리프로덤겔, 써지엔젤 알파",기타,흉터관리재료
+BM5000JQ,서울성모,Mepitel Film 6*7Cm 296170 (Molnlycke Health Care Ab),피부보호제,기타
+BM5000JQ,서울성모,Mepitel Film 10*12Cm 296270 (Molnlycke Health Care Ab),피부보호제,기타
+BM5000JQ,서울성모,Mepitel Film 10*25Cm 296470 (Molnlycke Health Care Ab),피부보호제,기타
+BM5000JQ,서울성모,Mepitel Film 15*20Cm 296670 (Molnlycke Health Care Ab),피부보호제,기타
+BM5000TB,아산,"닥터AP 이너케어, 닥터페민 이너케어, Y-FLOW, 와이플로, MT-GEL",피부보호제,기타
+BM5000VU,아산,셀퓨전씨 엑스퍼트 배리덤 크림 엠디,피부보호제,기타
+BM5001JQ,아산,"MEPIFORM, 10CM*18CM",흉터관리재료,기타
+BM5001UG,아산,1 PRIMARY WOUND DRESSING,피부보호제,기타
+BM5001VU,아산,셀퓨전씨 엑스퍼트 배리덤 로션 엠디,피부보호제,기타
+BM5002DK,아산,인트린직 로션 엠디,피부보호제,기타
+BM5002DK,서울성모,인트린직 로션 엠디 500g/Pump 인트린직 로션 엠디 더블베리어인핸서 500 (Dongwha Pharm),피부보호제,기타
+BM5002ED,아산,"스카클리닉-THIN, MEDITOUCH SCAR THIN (메디터치 스카 씬)",흉터관리재료,기타
+BM5002HP,아산,ZEROID INTENSIVE LOTION MD,피부보호제,기타
+BM5002HP,서울성모,"Zeroid Intensive Lotion MD 300ml  (Neo Pharm Co.,Ltd)",피부보호제,기타
+BM5004OH,아산,MU-TERASIL,피부보호제,기타
+BM5011CD,아산,CICA-CARE 12*6CM,흉터관리재료,기타
+BM5012JP,삼성,STRATAMED,기타,흉터관리재료
+BM5013JP,아산,STRATAXRT,흉터관리재료,기타
+BM5100AL,서울성모,"애드고픽스부직반창고 15*10Cm,200EA/BX AF-100015 (Addgocompany)",드레싱 고정류,기타
+BM5100DE,삼성,아산메디칼하이파픽스부직반창고,기타,드레싱 고정류
+BM5101SG,삼성,코리아메드케어롤,기타,드레싱 고정류
+BM5104SO,아산,하이퍼스킨프리미엄플러스,드레싱 고정류,기타
+BM5107GJ,아산,리코가드(RHICO GUARD),드레싱 고정류,기타
+BM5107GJ,서울성모,리코가드(Rhico Guard)  NPH-001 (T&L(티앤엘)),드레싱 고정류,기타
+BM5112CD,아산,OPSITE FLEXIFIX 10CM*10M,드레싱 고정류,기타
+BM5113AM,아산,NEW-PLUS ROL 100MM×10M,드레싱 고정류,기타
+BM9001TJ,아산,IALURIL,방광내 점적주입 재료,기타
+BM9101TZ,아산,UROCUFF,압력요류검사용 커프,기타
+BM9101TZ,서울성모,Urocuff Disposable 38mm Urocuff (SRS Medical Corp),압력요류검사용 커프,기타
+BTB01013,아산,ALLOSPINE(LAMINAR SPACER),척추전용형 동종골(MACHINED ALLOGRAFT BONE SPACER),기타
+BTB01222,서울성모,Cervical Spacer W/Cancellous All Size  (엘앤씨바이오),척추전용형 동종골(MACHINED ALLOGRAFT BONE SPACER),기타
+BTS01032,아산,ALLOMEND,동종진피,기타
+BTS01055,아산,"PZB SKIN IMPLANT, ALLOSYS D, PZB SKIN FILM, PZB SKIN SHIELD, PZB SKIN NOODLE",동종진피,기타
+BTS01313,아산,CGDERM MATRIX - IMPLANT,동종진피,기타
+BTS01313,서울성모,"Cgderm Matrix - Implant Cm²,All Size  (CGBio(시지바이오))",동종진피,기타
+BTS01413,서울성모,"CGDerm Spinkle (시지덤 스핀클), Novogrid (노보그리드) Cm² CGDerm Spinkle (시지덤 스핀클) (CGBio(시지바이오))",동종진피,기타
+BTS02055,아산,"PZB SKIN SERIES S, ALLOSYS D",동종진피,기타
+BTT01026,아산,"BELLAGEN, UROGEN, SUREDERM UROGEN, CELLREDM",동종진피,기타
+BTT01032,삼성,"TISSUEGEN(티슈젠), AESTEN(에스텐)",기타,동종진피
+BTT01132,삼성,"MEGAFILL HI-JECT (메가필 하이-젝트), AESTEN INJECT (에스텐 인젝트)",기타,동종진피
+G2201002,서울성모,"[TAVI용]Edwards Sapien 3 Transcatheter Heart Valve With Commander Delivery System Set,All Size(Edwards Lifesciences Llc)",경피적 대동맥판 삽입용,기타
+G2201103,서울성모,"[TAVI용]Evolut FX System Set,All Size  (Medtronic Inc.)",경피적 대동맥판 삽입용,기타
+G2201121,서울성모,"Navitor Transcatheter Heart Valve Set,All Size  (Abbott Medical)",경피적 대동맥판 삽입용,기타
+J5003031,서울성모,[TAVI용]Edwards Expandable Introducer Sheath Set All Size  (Edwards Lifesciences Llc),경피적 대동맥판 삽입용,기타
+J5003206,서울성모,"[TAVI용]Sentrant Introducer Sheath [TAVI용] All Size,18Fr.미만  (Medtronic Inc.)",경피적 대동맥판 삽입용,기타
+J6015001,서울성모,[TAVI용]Safari Guidewire All Size  (Lake Region Medical),경피적 대동맥판 삽입용,기타
+J6015006,서울성모,"[TAVI용]Confida Brechker Guidewire 30mm,260Cm  (Medtronic Corevalve Llc)",경피적 대동맥판 삽입용,기타
+J8061001,서울성모,"[TAVI용]Z-Med Ⅱ Percutaneous Transluminal Valvuloplasty Catheter All Size  (Numed, Inc.)",경피적 대동맥판 삽입용,기타
+K9201049,서울성모,"[본인부담80/비급여](대퇴-기기형)X Band Femoral Bandage,Syringe  (Gn Co., Ltd. )",비침습적 지혈용,기타
+K9202152,서울성모,[본인부담80/비급여](대퇴-밴드형) Comfortable Pressure Band All Size  (KmHealthcare Cheorwon Branch),비침습적 지혈용,기타
+K9205126,서울성모,[본인부담80/비급여](패드형)Axiostat Patch 국소 지혈용 드레싱 All Size  (Axio Biosolutions Pvt. Ltd.),비침습적 지혈용,기타
+M3300005,서울성모,[본인부담80/비급여][콜라겐함유]Collatamp G 5*5Cm A00148 (Syntacoll Gmbh),콜라겐함유 창상치유촉진드레싱류,기타
+M3300006,서울성모,"[본인부담80/비급여][콜라겐함유]Proheal 51*51*3mm,Steril 83032-001 (Medskin Solution Dr.Suwelack Ag)",콜라겐함유 창상치유촉진드레싱류,기타
+M3300010,서울성모,"[본인부담80/비급여][콜라겐함유]젠타큐(Genta Q),콜라실드 더블액션,케이비폼,이노티스(Inotiss),아이키폼(Ikey Form All Size[5Cm*5Cm] (BNC Korea)",콜라겐함유 창상치유촉진드레싱류,기타
+M3300105,서울성모,[본인부담80/비급여][콜라겐함유]Collatamp G All Size  (Syntacoll Gmbh),콜라겐함유 창상치유촉진드레싱류,기타
+M3300106,서울성모,"[본인부담80/비급여][콜라겐함유]Proheal 102*102*3mm,Steril 83030-001 (Medskin Solution Dr.Suwelack Ag)",콜라겐함유 창상치유촉진드레싱류,기타
+M3300110,서울성모,"[본인부담80/비급여][콜라겐함유]젠타큐(Genta Q),콜라실드 더블액션,케이비폼,이노티스(Inotiss),아이키폼(Ikey Form All Size[10Cm*10Cm] (BNC Korea)",콜라겐함유 창상치유촉진드레싱류,기타
+M3302007,서울성모,[본인부담80/비급여][콜라겐함유]Otocoll ø15*20mm OC1520 (Maxigen Biotech Inc.),콜라겐함유 창상치유촉진드레싱류,기타
+M3304002,서울성모,"[본인부담80/비급여][콜라겐함유]케어젤(Caregel) 3ml,2.5g CG-2.5 (Nkmeditech Inc.)",콜라겐함유 창상치유촉진드레싱류,기타
+M3304014,서울성모,[본인부담80/비급여]Juvencoll All Size  (Dmedresource),콜라겐함유 창상치유촉진드레싱류,기타
+M3304114,서울성모,[본인부담80/비급여]Juvencoll 3ml  (Dmedresource),콜라겐함유 창상치유촉진드레싱류,기타
+M3304214,서울성모,[본인부담80/비급여][콜라겐함유]Juvencoll 5.5ml  (Dmedresource),콜라겐함유 창상치유촉진드레싱류,기타
+M3304230,서울성모,"[본인부담80/비급여][콜라겐함유]Regencol, Regenfill, Regenwel 6g RGC-C060-T (Genewel)",콜라겐함유 창상치유촉진드레싱류,기타
+MZ001,서울성모,기능적 근자요법(FIMS)60분이상,이학요법료(물리치료료),처치 및 수술료
+MZ001,서울성모,기능적 근자요법(FIMS)40-60분,이학요법료(물리치료료),처치 및 수술료
+MZ001,서울성모,기능적 근자요법(FIMS)20-40분,이학요법료(물리치료료),처치 및 수술료
+MZ001,서울성모,기능적 근자요법(FIMS)20분이하,이학요법료(물리치료료),처치 및 수술료
+TX010,서울성모,[혁신](슬립큐)디지털 치료기기를 이용한 성인 만성 불면증 환자의 인지행동치료,검사료,정신요법료
+EX934,아산,인상채득 및 모형제작[1악당],검사료,치과 처치 및 수술료
+MZ015,아산,레이저광선치료,이학요법료(물리치료료),처치 및 수술료
+AZ007,서울성모,치태조절 교육,기본진료료,치과 처치 및 수술료
+BTT01332,서울성모,"Es Fill,Re2O,Elravie Re2O,Re2O Fine,Elravie Re2O Fine,Elravie Re2O V (L&C Bio(엘앤씨바이오)",동종진피,기타
+BM5000EU,아산,닥터디퍼런트 131 크림 엠디,피부보호제,기타
+BM5001EU,서울성모,닥터디퍼런트 311 크림 엠디 230g 311C-230 (Dareun Cosmetics Co. Ltd.),피부보호제,기타
+BM2000GH,아산,뮤코라신(MUCORASIN),피부보호제,기타
+BM5001DK,아산,인트린직 크림 엠디,피부보호제,기타
+BF0001HB,서울성모,Rotaio All Size  (Signus Medizintechnik Gmbh),척추고정용,기타
+BTB01019,세브란스,척추전용형 동종골 Cornerstone L-ASR 전규격,기타,척추전용형 동종골(MACHINED ALLOGRAFT BONE SPACER)
+BM5000AN,세브란스,큐템 제노베리어 인텐시브 크림 MD,기타,피부보호제
+BM2601MS,아산,"테라젠(TERAGEN), 마이젠(MYGEN), 리젠스타 씨(REGENSTA C)",연조직 재건용,기타
+BM5102PL,아산,화인롤픽스에이,드레싱 고정류,기타
+BM2000LJ,아산,ADVAN FILM,상처고정 및 보호용(카테터 고정용 제외),기타
+BTA03028,서울성모,AmnioFix Amniotic Membrane 4*4Cm APS-5440-OUS1 (Mimedx Tissue Service Llc),신경보존 양막이식술용 AMNIOTIC MEMBRANE,기타
+BL9100EU,아산,ANI SENSOR V2,전신마취 중 ANI 감시용,기타
+BI0202YX,아산,ARTISAN,조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0202YX,서울성모,(경성)Artisan(Lens) All Size  (Ophtec B.V),조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BE4201LF,아산,ASCENSION FINGER JOINT IMPLANT(PROXIMAL+DISTAL COMPONENT),기타 관절치환용 재료,기타
+BE4201LF,서울성모,"Ascension Finger Joint(Proximal+Distal Component) Set,All Size  (Ascension Orthopedics Inc)",기타 관절치환용 재료,기타
+BM2600AJ,서울성모,"Atelo Q, Reon Seal 3%*1cc AteloQ301 (Aju Pharm Co., Ltd.)",연조직 재건용,기타
+BM2600AJ,서울성모,"Atelo Q, Reon Seal 3%*3cc AteloQ303 (Aju Pharm Co., Ltd.)",연조직 재건용,기타
+BM2600AJ,서울성모,"Atelo Q, Reon Seal 6%*1cc AteloQ601 (Aju Pharm Co., Ltd.)",연조직 재건용,기타
+BM2600AJ,서울성모,"Atelo Q, Reon Seal 6%*3cc AteloQ603 (Aju Pharm Co., Ltd.)",연조직 재건용,기타
+BM2621RA,서울성모,CartiFill 3cc 603 (Cellontech),대퇴과 연골손상에 대한 미세골절술용,기타
+BTB01035,아산,CORTICAL CANCELLOUS SPACER-LOR.,척추전용형 동종골(MACHINED ALLOGRAFT BONE SPACER),기타
+BM5101UE,아산,ECONOMY(그물망팬티),드레싱 고정류,기타
+BM3101DV,아산,ENDOTINE MIDFACE ST4.5,주름개선용 임플란트,기타
+BJ4803GZ,서울성모,Episol All Size . (Gs Medical),경막외강 신경박리술용,기타
+BC8003MG,아산,FGR MANDIBULAR,CRANIOFACIAL IMPLANTS,기타
+BM5106BF,아산,젠틀픽스에스지디반창고,드레싱 고정류,기타
+BM5106BF,서울성모,젠틀픽스에스지디반창고 8*8cm(3EA)  (Cobuild(코빌드)),드레싱 고정류,기타
+BC1201EF,아산,GIPSHOE WALKER,보조기,기타
+BK7101WT,서울성모,Hekahaft 4m*4Cm  (Van Heek Medical),자착성(탄력)붕대,기타
+BK7101WT,서울성모,Hekahaft 4m*6Cm  (Van Heek Medical),자착성(탄력)붕대,기타
+BK7101WT,서울성모,Hekahaft 4m*8Cm  (Van Heek Medical),자착성(탄력)붕대,기타
+BK7101WT,서울성모,Hekahaft 4m*10Cm  (Van Heek Medical),자착성(탄력)붕대,기타
+BK7101WT,서울성모,Hekahaft 20m*8Cm  (Van Heek Medical),자착성(탄력)붕대,기타
+BK7101WT,서울성모,Hekahaft 20m*10Cm WI0627-1 (Van Heek Medical),자착성(탄력)붕대,기타
+BF0401WQ,아산,INTRASPINE,척추극돌기간고정용,기타
+BI0701KG,아산,KERARING,각막내 링 삽입수술용(원추각막),기타
+BM5001DY,세브란스,Lacudy 1.5ml,기타,피부보호제
+BM5001DY,세브란스,Lacudy 2.0ml,기타,피부보호제
+BM0001EE,서울성모,"Mammotome System,EX Probe 8G HH8BEX (Devicor Medical Products,Inc)",유방 생검용,기타
+BC7004BW,아산,MEDPOR BLOCK,CRANIOFACIAL IMPLANTS,기타
+BC7006BW,아산,MEDPOR CHIN PRODUCT,CRANIOFACIAL IMPLANTS,기타
+BC7007BW,아산,MEDPOR MALAR PRODUCT,CRANIOFACIAL IMPLANTS,기타
+BC7010BW,아산,MEDPOR TITAN OFW,CRANIOFACIAL IMPLANTS,기타
+BC7010BW,서울성모,Medpor Titan OFW All Size  (Stryker Leibinger Gmbh&Co.Kg),CRANIOFACIAL IMPLANTS,기타
+BM2602OT,아산,"MEGANUOVO, MEGANUOVO S",연조직 재건용,기타
+BM5111OT,아산,MEGAHEAL,흉터관리재료,기타
+BJ4803XU,아산,NEEDLEVIEW CH,내시경적 경막외강 신경근성형술용,기타
+BTA03041,서울성모,Neuropoten 5.0*2.0Cm(2L) ML.5020.2L (엠에스바이오),신경보존 양막이식술용 AMNIOTIC MEMBRANE,기타
+BM2000DC,아산,N-FIX,상처고정 및 보호용(카테터 고정용 제외),기타
+BC1227OC,서울성모,Night Elbow Splint Set All Size  (Eugene Medicare Co.Ltd),압박고정용 치료재료,기타
+BM5003LJ,아산,N-SEAL,피부보호제,기타
+BF0100RJ,서울성모,Oxiplex1 3ml Oxiplex(FPC-09016) (Fziomed Inc),척추경막외 유착방지제,기타
+BC0106ED,서울성모,"Penoss,Pedi-Stick Plus ø3.5mm*20mm PO20 (Hansbiomed(한스바이오메드))",인체조직유래 2차 가공뼈,기타
+BM2601DU,아산,PERMACOL,연조직 재건용,기타
+BC8005QH,아산,PRIMARY-MF,CRANIOFACIAL IMPLANTS,기타
+BC8002QH,아산,PRIMARY-O,CRANIOFACIAL IMPLANTS,기타
+BJ4801IG,서울성모,"Racz Catheter System(RX Coude,Blunt Epidural Needle포함) All Size (Epimed International)",경막외강 신경박리술 및 감압 신경성형술용,기타
+BC0103BU,아산,RAFUGEN DBM GEL PRO,인체조직유래 2차 가공뼈,기타
+BM2602QQ,세브란스,Regenpatch(리젠패치),기타,연조직 재건용
+BL3000UE,아산,RELEASE ADHESIVE REMOVER,OSTOMY용 ACCESSORY,기타
+BL7601SE,서울성모,"Retro MTA-Ortho MTA II Powder 0.3g+Liquid 0.15g,8EA/PK RetroMTA-1 (BioMTA(바이오엠티에이))",기타근관충전재(MTA),기타
+BTT01145,아산,"S GEN INJECT, HAHA GEN INJECT, MEDPARK FILL",동종진피,기타
+BM5121HF,세브란스,SiliKhan Dressing 4.4*4.4cm,기타,드레싱 고정류
+BL3003EL,세브란스,Skin Gel(피부보호필름),기타,OSTOMY용 ACCESSORY
+BJ4807RA,서울성모,"ST Reed Plus All Size . (Seawon Medi-Tech Co.,Ltd.)",경막외강 신경박리술용,기타
+BJ4812RA,서울성모,"Beat Stim 295*210*Ø2.1mm PRF-D21-N (Seawon Medi-Tech Co.,Ltd.)",경막외강 신경박리술 및 감압 신경성형술용,기타
+BTB01025,아산,STERIGRAFT ACF SPACER,척추전용형 동종골(MACHINED ALLOGRAFT BONE SPACER),기타
+BM5001GO,아산,스트레치마크 케어 겔(STRETCHMARK CARE GEL),흉터관리재료,기타
+BF0100SX,아산,수술엔(SUSUL N),척추경막외 유착방지제,기타
+BC7001AT,아산,SYNPOR SHEET,CRANIOFACIAL IMPLANTS,기타
+BC7005AT,아산,SYNPOR TITANIUM REINFORCED FAN PLATE WITH EXPOSED FIXATION HOLES,CRANIOFACIAL IMPLANTS,기타
+BI0200FD,서울성모,(연성)Synthesis Plus All Size  (Cutting Edge SAS),조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0205LN,아산,"TECNIS SYMFONY EXTENDED RANGE OF VISION IOL, TECNIS SYMFONY PLUS EXTENDED RANGE OF VISION IOL",조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BJ4521PK,아산,"DUALPRO™ IVUS+NIRS IMAGING CATHETER , TVC CATHETER -DUALPRO",혈관내 근적외선 분광분석 CATHETER,기타
+BI0201DB,아산,"VIVINEX™ GEMETRIC™, VIVINEX™ GEMETRIC™ PLUS",조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BI0200DB,아산,"VIVINEX™ GEMETRIC™ TORIC, VIVINEX™ GEMETRIC™ PLUS TORIC",조절성 인공수정체 (ACCOMMODATIVE IOL),기타
+BC1207OR,아산,"X-CORSET(LOW, HIGH)",보조기,기타
+BL3001EA,아산,NO STING BARRIER FILM 3343 1ML,OSTOMY용 ACCESSORY,기타
+UB001,서울성모,Implant,치과 처치 및 수술료,치과의 보철료
+UW607F320,아산,GOLD크라운세팅(금니),치과의 보철료,치과 처치 및 수술료
+UW608F310,아산,포세린금속도재관크라운세팅,치과의 보철료,치과 처치 및 수술료
+UW608F320,아산,포세린골드도재관크라운세팅,치과의 보철료,치과 처치 및 수술료
+UW609F340,서울성모,I.P.S Crown,치과 처치 및 수술료,치과의 보철료
+BL7500GP,아산,GEISTLICH FIBRO-GIDE,"연조직재생유도재, 흡수성/천연재료 콜라겐",기타
